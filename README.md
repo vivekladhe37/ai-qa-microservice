@@ -1,6 +1,6 @@
 # AI-Powered Q&A Microservice
 
-A production-grade, cloud-native AI Q&A system built with microservices architecture, deployed on AWS ECS Fargate using Terraform and GitHub Actions CI/CD.
+A cloud-native AI Q&A portfolio project built as two microservices, deployed on AWS ECS Fargate using Terraform and GitHub Actions CI/CD. Known trade-off: secrets are injected as ECS container environment variables rather than through AWS Secrets Manager or SSM.
 
 ## Architecture
 
